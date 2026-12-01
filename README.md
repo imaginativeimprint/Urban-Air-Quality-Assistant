@@ -4,7 +4,7 @@
 Live AQI + pollutant breakdown for any city, 24-hour trend, best outdoor window, and persona-based
 health advice powered by **Gemini 2.5 Flash**. Data: **Open-Meteo** (no key needed).
 
-**Live app:** _add your streamlit.app URL_
+**Live app:** https://urban-air-quality-assistant-8svfxc327vymyezknbqumd.streamlit.app/
 
 ## Architecture
 ```mermaid
